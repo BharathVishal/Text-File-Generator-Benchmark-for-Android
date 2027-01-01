@@ -9,7 +9,7 @@ extensions.configure<ApplicationExtension> {
     namespace = "com.bharathvishal.textfilegeneratorbenchmark"
     compileSdk {
         version = release(37) {
-            minorApiLevel = 1
+            minorApiLevel = 2
         }
     }
     defaultConfig {
@@ -17,10 +17,10 @@ extensions.configure<ApplicationExtension> {
         vectorDrawables {
             useSupportLibrary = true
         }
-        minSdk = 24
+        minSdk = 25
         targetSdk = 37
-        versionCode = 119
-        versionName = "3.8"
+        versionCode = 125
+        versionName = "4.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures {

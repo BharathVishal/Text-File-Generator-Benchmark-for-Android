@@ -1,5 +1,24 @@
 <resources>
     <string name="app_name">Text File Generator and Benchmark</string>
-    <string name="txtCredits">© 2020–2026. Developed by Bharath Vishal. Open Source Software licensed with Apache-2.0 license.
+    <string name="txtCredits">© 2020–2027. Developed by Bharath Vishal. Open Source Software licensed with Apache-2.0 license.
     </string>
+    <string name="app_description">This app is used for benchmarking purposes.\nTap the generate button to generate text files in the app\'s private storage (files/FileBenchmark/).</string>
+    <string name="file_count_label">Number of files to be generated</string>
+    <string name="use_single_task">Use a single task to generate files</string>
+    <string name="generate_files">Generate Text Files</string>
+    <string name="cleanup_files">Cleanup Generated Files</string>
+    <string name="generating_files">Generating Text Files</string>
+    <string name="generation_progress">Generating files, please wait\nProgress: %1$d/%2$d</string>
+    <string name="benchmark_results">Benchmark Results</string>
+    <string name="result_single_task">Total time to generate %1$d files: %2$d ms\nUsed single task to generate files</string>
+    <string name="result_parallel_tasks">Total time to generate %1$d files: %2$d ms\nUsed four parallel tasks to generate files</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="invalid_file_count">Enter a value between 1 and 50000</string>
+    <string name="files_generated">Generated files successfully!</string>
+    <string name="generation_failed">Could not generate all the files</string>
+    <string name="files_deleted">Deleted all generated files</string>
+    <string name="generation_stopped">You have stopped the file generation</string>
+    <string name="generation_aborted">You have aborted the benchmark</string>
+    <string name="press_back_again">Please press BACK again to exit</string>
 </resources>
